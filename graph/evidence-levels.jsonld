@@ -1,0 +1,54 @@
+{
+  "@context": "./context.jsonld",
+  "@graph": [
+    {
+      "@id": "kg:evidence/systematic-review-meta-analysis",
+      "@type": "EvidenceLevel",
+      "title": "Systematic Review / Meta-Analysis",
+      "description": "Systematic synthesis of multiple studies with quantitative pooling of results. Highest level of evidence for intervention effectiveness.",
+      "rank": 1
+    },
+    {
+      "@id": "kg:evidence/rct",
+      "@type": "EvidenceLevel",
+      "title": "Randomized Controlled Trial",
+      "description": "Experimental study with random allocation to intervention and control groups. Gold standard for establishing causation.",
+      "rank": 2
+    },
+    {
+      "@id": "kg:evidence/prospective-cohort",
+      "@type": "EvidenceLevel",
+      "title": "Prospective Cohort Study",
+      "description": "Observational study following a defined group over time to measure outcomes.",
+      "rank": 3
+    },
+    {
+      "@id": "kg:evidence/cross-sectional",
+      "@type": "EvidenceLevel",
+      "title": "Cross-Sectional Study",
+      "description": "Observational study measuring exposure and outcome at a single point in time. Cannot establish causation.",
+      "rank": 4
+    },
+    {
+      "@id": "kg:evidence/narrative-review",
+      "@type": "EvidenceLevel",
+      "title": "Narrative Review / Consensus Statement",
+      "description": "Expert-authored synthesis without systematic search methodology, or consensus statements from expert panels.",
+      "rank": 5
+    },
+    {
+      "@id": "kg:evidence/theoretical-model",
+      "@type": "EvidenceLevel",
+      "title": "Theoretical Model",
+      "description": "Mathematical or conceptual framework derived from domain principles. Generates testable hypotheses.",
+      "rank": 6
+    },
+    {
+      "@id": "kg:evidence/case-study",
+      "@type": "EvidenceLevel",
+      "title": "Case Study",
+      "description": "Detailed report of a single subject or small group. Lowest generalizability but can reveal novel phenomena.",
+      "rank": 7
+    }
+  ]
+}

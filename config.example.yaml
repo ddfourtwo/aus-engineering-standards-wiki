@@ -1,0 +1,36 @@
+project:
+  name: "My Knowledge Base"
+  slug: "my-kb"
+  # Prefix used in JSON-LD @id fields and stripped when writing to Neo4j.
+  # Pick something short and unique to your project. e.g. "sskg:" for sports science.
+  node_prefix: "mykb:"
+  # Base vocabulary URL for the JSON-LD @context.
+  vocab_url: "https://example.com/kg/"
+
+# List of top-level domain slugs for this knowledge base.
+# These become wiki/domains/<slug>.md pages and corpus/downloads/<slug>/ folders.
+domains:
+  - example-domain-1
+  - example-domain-2
+
+neo4j:
+  uri: "bolt://127.0.0.1:7687"  # use SSH tunnel for remote servers
+  user: "neo4j"
+  ssh_host: ""       # e.g. root@1.2.3.4  (leave blank if Neo4j is local)
+  ssh_key: "~/.ssh/id_rsa"
+
+embedding:
+  endpoint: "https://api.synthetic.new/openai/v1/embeddings"
+  model: "hf:nomic-ai/nomic-embed-text-v1.5"
+  dim: 768
+  # Name of the env var that holds the API key for the embedding service.
+  api_key_env: "SYNTHETIC_API_KEY"
+
+corpus:
+  # Path to the inboard corpus relative to project root.
+  # PDFs/epubs live here; they are gitignored by extension.
+  path: "./corpus"
+
+curate:
+  # Email sent to OpenAlex as a polite identifier.
+  polite_email: "you@example.com"

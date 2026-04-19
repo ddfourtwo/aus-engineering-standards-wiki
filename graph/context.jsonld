@@ -1,0 +1,73 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@vocab": "https://example.com/kg/",
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "cito": "http://purl.org/spar/cito/",
+    "fabio": "http://purl.org/spar/fabio/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+
+    "Paper": "fabio:Expression",
+    "Concept": "skos:Concept",
+    "Researcher": "schema:Person",
+    "Framework": "kg:Framework",
+    "TrainingPrinciple": "kg:TrainingPrinciple",
+    "Contraindication": "kg:Contraindication",
+    "Domain": "skos:ConceptScheme",
+    "EvidenceLevel": "kg:EvidenceLevel",
+    "Protocol": "kg:Protocol",
+
+    "title": "dcterms:title",
+    "description": "dcterms:description",
+    "authors": "schema:author",
+    "year": "schema:datePublished",
+    "doi": "bibo:doi",
+    "journal": "schema:isPartOf",
+    "domains": {
+      "@id": "kg:domain",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "evidenceLevel": {
+      "@id": "kg:evidenceLevel",
+      "@type": "@id"
+    },
+    "synonyms": {
+      "@id": "skos:altLabel",
+      "@container": "@set"
+    },
+    "status": "kg:status",
+    "components": {
+      "@id": "kg:components",
+      "@type": "@id",
+      "@container": "@list"
+    },
+    "appliesTo": {
+      "@id": "kg:appliesTo",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "condition": "kg:condition",
+    "intervention": "kg:intervention",
+    "riskLevel": "kg:riskLevel",
+    "effect": "kg:effect",
+    "recommendation": "kg:recommendation",
+    "supportingPapers": {
+      "@id": "kg:supportingPapers",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "establishes": "cito:establishes",
+    "contradicts": "cito:disputes",
+    "extends": "cito:extends",
+    "conflictsWith": "kg:conflictsWith",
+    "autoregulation": "kg:autoregulation",
+    "fieldApplicable": "kg:fieldApplicable",
+    "equipmentRequired": {
+      "@id": "kg:equipmentRequired",
+      "@container": "@list"
+    }
+  }
+}

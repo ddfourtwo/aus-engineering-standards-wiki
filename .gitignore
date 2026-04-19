@@ -1,0 +1,29 @@
+# Raw source files -- too large for git; tracked in corpus/ but excluded by extension
+corpus/downloads/**/*.pdf
+corpus/downloads/**/*.epub
+corpus/downloads/**/*.djvu
+corpus/research/**/*.pdf
+
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Chunk-ingest intermediates (regeneratable from wiki/)
+build/
+
+# Misc
+*.log
+tasks.json
