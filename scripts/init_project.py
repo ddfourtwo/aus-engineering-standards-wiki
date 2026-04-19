@@ -220,6 +220,10 @@ def main() -> int:
     # wiki/index.md stub
     idx = root / "wiki" / "index.md"
     if not idx.exists():
+        domain_rows = "".join(
+            f"| [{s.replace('-', ' ').title()}](domains/{s}.md) | TODO | {TODAY} |\n"
+            for s in domain_slugs
+        )
         idx.write_text(f"""\
 # Wiki Index
 
@@ -228,7 +232,7 @@ _Last updated: {TODAY} — 0 pages_
 ## Domains
 | Page | Summary | Updated |
 |------|---------|---------|
-{"".join(f"| [{s.replace('-', ' ').title()}](domains/{s}.md) | TODO | {TODAY} |\n" for s in domain_slugs)}
+{domain_rows}
 ## Concepts
 | Page | Domain | Evidence | Updated |
 |------|--------|----------|---------|
