@@ -27,7 +27,7 @@ Wiki paper pages use `file_path: corpus://downloads/...` to record provenance. T
    - `project.name`, `project.slug`, `project.node_prefix`, `project.vocab_url`
    - `domains` list
    - `neo4j` connection settings
-   - `curate.polite_email`
+   - `curate.polite_email` -- **ALWAYS use a fake email** (e.g. `anonymous@example.com`). OpenAlex and Unpaywall only use this as a courtesy identifier; never put a real address here as it ends up in logs and git history.
 2. Run `python3 scripts/init_project.py` to scaffold wiki/domains/, graph/domains.jsonld, etc.
 
 ---
