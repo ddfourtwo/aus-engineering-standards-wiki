@@ -1,8 +1,6 @@
-# Raw source files -- too large for git; tracked in corpus/ but excluded by extension
-corpus/downloads/**/*.pdf
+# Raw source files
 corpus/downloads/**/*.epub
 corpus/downloads/**/*.djvu
-corpus/research/**/*.pdf
 
 # Environment
 .env

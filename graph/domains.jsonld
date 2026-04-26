@@ -1,0 +1,53 @@
+{
+  "@context": "./context.jsonld",
+  "@graph": [
+    {
+      "@id": "auseng:domain/structural",
+      "@type": "Domain",
+      "title": "Structural",
+      "description": "TODO: describe the structural domain."
+    },
+    {
+      "@id": "auseng:domain/civil",
+      "@type": "Domain",
+      "title": "Civil",
+      "description": "TODO: describe the civil domain."
+    },
+    {
+      "@id": "auseng:domain/electrical",
+      "@type": "Domain",
+      "title": "Electrical",
+      "description": "TODO: describe the electrical domain."
+    },
+    {
+      "@id": "auseng:domain/mechanical",
+      "@type": "Domain",
+      "title": "Mechanical",
+      "description": "TODO: describe the mechanical domain."
+    },
+    {
+      "@id": "auseng:domain/fire-safety",
+      "@type": "Domain",
+      "title": "Fire Safety",
+      "description": "TODO: describe the fire-safety domain."
+    },
+    {
+      "@id": "auseng:domain/environmental",
+      "@type": "Domain",
+      "title": "Environmental",
+      "description": "TODO: describe the environmental domain."
+    },
+    {
+      "@id": "auseng:domain/geotechnical",
+      "@type": "Domain",
+      "title": "Geotechnical",
+      "description": "TODO: describe the geotechnical domain."
+    },
+    {
+      "@id": "auseng:domain/building-codes",
+      "@type": "Domain",
+      "title": "Building Codes",
+      "description": "TODO: describe the building-codes domain."
+    }
+  ]
+}

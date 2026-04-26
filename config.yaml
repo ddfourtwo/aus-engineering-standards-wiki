@@ -1,17 +1,22 @@
 project:
-  name: "My Knowledge Base"
-  slug: "my-kb"
+  name: "Australian Engineering Standards Wiki"
+  slug: "aus-eng-standards"
   # Prefix used in JSON-LD @id fields and stripped when writing to Neo4j.
-  # Pick something short and unique to your project. e.g. "sskg:" for sports science.
-  node_prefix: "mykb:"
+  node_prefix: "auseng:"
   # Base vocabulary URL for the JSON-LD @context.
-  vocab_url: "https://example.com/kg/"
+  vocab_url: "https://example.com/aus-eng-standards/kg/"
 
 # List of top-level domain slugs for this knowledge base.
 # These become wiki/domains/<slug>.md pages and corpus/downloads/<slug>/ folders.
 domains:
-  - example-domain-1
-  - example-domain-2
+  - structural
+  - civil
+  - electrical
+  - mechanical
+  - fire-safety
+  - environmental
+  - geotechnical
+  - building-codes
 
 neo4j:
   uri: "bolt://127.0.0.1:7687"  # use SSH tunnel for remote servers
@@ -33,4 +38,4 @@ corpus:
 
 curate:
   # Email sent to OpenAlex as a polite identifier.
-  polite_email: "you@example.com"
+  polite_email: "daniel@danielgreig.com"

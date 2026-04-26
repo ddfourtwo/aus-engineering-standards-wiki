@@ -1,72 +1,67 @@
 {
   "@context": {
     "@version": 1.1,
-    "@vocab": "https://example.com/kg/",
+    "@vocab": "https://example.com/aus-eng-standards/kg/",
     "schema": "https://schema.org/",
     "dcterms": "http://purl.org/dc/terms/",
     "bibo": "http://purl.org/ontology/bibo/",
     "cito": "http://purl.org/spar/cito/",
     "fabio": "http://purl.org/spar/fabio/",
     "skos": "http://www.w3.org/2004/02/skos/core#",
-
+    "auseng": "https://example.com/aus-eng-standards/kg/",
     "Paper": "fabio:Expression",
     "Concept": "skos:Concept",
     "Researcher": "schema:Person",
-    "Framework": "kg:Framework",
-    "TrainingPrinciple": "kg:TrainingPrinciple",
-    "Contraindication": "kg:Contraindication",
+    "Framework": "auseng:Framework",
+    "TrainingPrinciple": "auseng:TrainingPrinciple",
+    "Contraindication": "auseng:Contraindication",
     "Domain": "skos:ConceptScheme",
-    "EvidenceLevel": "kg:EvidenceLevel",
-    "Protocol": "kg:Protocol",
-
+    "EvidenceLevel": "auseng:EvidenceLevel",
+    "Protocol": "auseng:Protocol",
     "title": "dcterms:title",
     "description": "dcterms:description",
-    "authors": "schema:author",
-    "year": "schema:datePublished",
-    "doi": "bibo:doi",
-    "journal": "schema:isPartOf",
     "domains": {
-      "@id": "kg:domain",
+      "@id": "auseng:domain",
       "@type": "@id",
       "@container": "@set"
     },
     "evidenceLevel": {
-      "@id": "kg:evidenceLevel",
+      "@id": "auseng:evidenceLevel",
       "@type": "@id"
     },
     "synonyms": {
       "@id": "skos:altLabel",
       "@container": "@set"
     },
-    "status": "kg:status",
+    "status": "auseng:status",
     "components": {
-      "@id": "kg:components",
+      "@id": "auseng:components",
       "@type": "@id",
       "@container": "@list"
     },
     "appliesTo": {
-      "@id": "kg:appliesTo",
+      "@id": "auseng:appliesTo",
       "@type": "@id",
       "@container": "@set"
     },
-    "condition": "kg:condition",
-    "intervention": "kg:intervention",
-    "riskLevel": "kg:riskLevel",
-    "effect": "kg:effect",
-    "recommendation": "kg:recommendation",
+    "condition": "auseng:condition",
+    "intervention": "auseng:intervention",
+    "riskLevel": "auseng:riskLevel",
+    "effect": "auseng:effect",
+    "recommendation": "auseng:recommendation",
     "supportingPapers": {
-      "@id": "kg:supportingPapers",
+      "@id": "auseng:supportingPapers",
       "@type": "@id",
       "@container": "@set"
     },
     "establishes": "cito:establishes",
     "contradicts": "cito:disputes",
     "extends": "cito:extends",
-    "conflictsWith": "kg:conflictsWith",
-    "autoregulation": "kg:autoregulation",
-    "fieldApplicable": "kg:fieldApplicable",
+    "conflictsWith": "auseng:conflictsWith",
+    "autoregulation": "auseng:autoregulation",
+    "fieldApplicable": "auseng:fieldApplicable",
     "equipmentRequired": {
-      "@id": "kg:equipmentRequired",
+      "@id": "auseng:equipmentRequired",
       "@container": "@list"
     }
   }
